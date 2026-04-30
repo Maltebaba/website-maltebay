@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malte Bay</title>
+    <style>
+        :root {
+            --bg-color: #050505;
+            --card-bg: #111111;
+            --text-color: #ffffff;
+            --accent: #2a2a2a;
+            --hover: #3a3a3a;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 60px; 
+            box-sizing: border-box;
+        }
+        
+        /* Navbar Styles */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--card-bg);
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.9);
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            border-bottom: 1px solid #1f1f1f;
+        }
+        .navbar a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: all 0.2s ease;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+        .navbar a:hover {
+            color: #ffffff;
+            background-color: var(--accent);
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            max-width: 1000px;
+            gap: 40px;
+            padding: 40px 50px;
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+            border: 1px solid #1f1f1f;
+        }
+        .header-section {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .avatar {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+        h1 {
+            font-weight: 800;
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: -1.5px;
+        }
+        .stats-section {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 400px;
+        }
+        .stats-img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid var(--accent);
+        }
+        .social-links {
+            margin-top: 20px;
+            display: flex;
+            gap: 12px;
+        }
+        .social-links a {
+            flex: 1;
+            text-align: center;
+            background-color: var(--accent);
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            padding: 14px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+        .social-links a:hover {
+            background-color: var(--hover);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="index.html">Malte Bay</a>
+        <a href="deadlockBuilds.html" class="active">Deadlock Builds</a>
+        <a href="calculator.html">RS Calculator</a>
+    </div>
+
+    <div class="container">
+        <div class="header-section">
+            <img src="3395196b-54e2-4b07-828e-5d1117224411.jpg" alt="Lego Face" class="avatar">
+            <h1>Malte Bay</h1>
+        </div>
+
+        <div class="stats-section">
+            <img src="FB31D3E2-6210-4EA7-9556-D7C1C195BD94.png" alt="Leetify Stats" class="stats-img">
+            <div class="social-links">
+                <a href="https://www.faceit.com/en/players/M-03" target="_blank">Faceit</a>
+                <a href="https://steamcommunity.com/id/thenokk/" target="_blank">Steam</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

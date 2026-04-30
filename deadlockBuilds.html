@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deadlock Builds</title>
+    <style>
+        :root {
+            --bg-color: #050505;
+            --card-bg: #111111;
+            --text-color: #ffffff;
+            --accent: #2a2a2a;
+            --hover: #3a3a3a;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            padding-top: 80px; 
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        /* Navbar Styles */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--card-bg);
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.9);
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            border-bottom: 1px solid #1f1f1f;
+        }
+        .navbar a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: all 0.2s ease;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+        .navbar a:hover, .navbar a.active {
+            color: #ffffff;
+            background-color: var(--accent);
+        }
+
+        /* Build Layout Styles */
+        .builds-container {
+            width: 90%;
+            max-width: 1000px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            padding: 40px 50px;
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+            border: 1px solid #1f1f1f;
+            margin-bottom: 40px;
+        }
+        
+        .hero-row {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            background-color: var(--bg-color);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid var(--accent);
+        }
+
+        .hero-row h2 {
+            font-weight: 800;
+            font-size: 3rem;
+            margin: 0;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+            min-width: 250px; /* Keeps the images aligned uniformly */
+            color: #ffffff;
+        }
+
+        .hero-image {
+            max-width: 70%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            /* If your images are massive, you can uncomment the line below to restrict their height */
+            /* max-height: 400px; */ 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="index.html">Malte Bay</a>
+        <a href="deadlockBuilds.html" class="active">Deadlock Builds</a>
+        <a href="calculator.html">RS Calculator</a>
+    </div>
+
+    <div class="builds-container">
+        
+        <div class="hero-row">
+            <h2>Haze</h2>
+            <img src="haze.png" alt="Haze Build" class="hero-image">
+        </div>
+
+        <div class="hero-row">
+            <h2>Vindicta</h2>
+            <img src="vindicta.png" alt="Vindicta Build" class="hero-image">
+        </div>
+
+    </div>
+
+</body>
+</html>
